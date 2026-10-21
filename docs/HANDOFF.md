@@ -6,6 +6,14 @@
 > and append a dated entry to `docs/PROJECT-JOURNAL.md` for any **major** change — see
 > `docs/MAINTAINING-DOCS.md` for the rules.
 
+**Last updated:** 2026-10-21 (**README SEO pass for the Notetaker + voice-typing keyword clusters** —
+no code change. The opening paragraph now names "voice typing" and the on-device meeting notetaker;
+a new H2 "A free, open-source meeting notetaker that records locally" was added (parallel to the Wispr
+H2), with an honest comparison to Otter.ai/Fireflies/Fathom, a feature list, a Windows-only +
+extractive-summary caveat, and an "Also searched as" line for the meeting cluster; the dictation
+"Also searched as" line gained voice-typing phrasings. This mirrors the landing-site SEO work pushed
+the same day (4 new blog posts + keyword/FAQ additions in `aurascribe-landing`). Prior entry below.)
+
 **Last updated:** 2026-10-16 (**v2.2.0 release cut — Notetaker + speaker intelligence shipped**.
 Version bumped 2.1.0→**2.2.0** across the four synced files (package.json, Cargo.toml, Cargo.lock,
 tauri.conf.json). README updated (badge, a "New in v2.2.0 — Notetaker" callout, a Notetaker feature

@@ -1,6 +1,6 @@
 # AuraScribe
 
-**Free, open-source, 100% offline voice dictation for Windows, macOS & Linux** — a private, local alternative to Wispr Flow, Superwhisper, and Dragon. Press a hotkey, speak, and clean punctuated text appears at your cursor in any app. No account, no subscription, no cloud.
+**Free, open-source, 100% offline voice dictation and voice typing for Windows, macOS & Linux** — a private, local alternative to Wispr Flow, Superwhisper, and Dragon. Press a hotkey, speak, and clean punctuated text appears at your cursor in any app. It also includes a free, on-device **meeting notetaker** that records, transcribes, and summarises your calls entirely on your machine. No account, no subscription, no cloud.
 
 ![AuraScribe](https://img.shields.io/badge/version-2.2.0-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
@@ -87,7 +87,35 @@ On top of that, AuraScribe covers **Indian languages most tools ignore** — acc
 **Malayalam and Kannada** dictation (via AI4Bharat IndicConformer), plus 25 European and ~40 Asian
 languages. Your voice never leaves the machine.
 
-<sub>*Also searched as: free voice dictation, open source speech to text, offline dictation for Windows / Mac / Linux, local speech recognition, private voice typing, voice to text app, Wispr Flow alternative, Superwhisper alternative, Dragon alternative, Windows Voice Typing alternative.*</sub>
+<sub>*Also searched as: free voice dictation, free voice typing app, open source voice typing app, open source speech to text, offline dictation for Windows / Mac / Linux, local speech recognition, private voice typing, voice to text app, Wispr Flow alternative, free open source Wispr Flow, Superwhisper alternative, Dragon alternative, Windows Voice Typing alternative.*</sub>
+
+## 🧑‍🤝‍🧑 A free, open-source meeting notetaker that records locally *(Windows)*
+
+Need a **free meeting notetaker** — one that handles **meeting recording, transcription, and
+summaries** without a subscription and without a bot in your call? AuraScribe's **Notetaker** does all
+of that **100% on your own machine**. Unlike Otter.ai, Fireflies, or Fathom, no bot joins the meeting
+and nothing is uploaded: it records the **call audio you hear plus your microphone**, transcribes both
+on-device, and keeps every recording and transcript local.
+
+- 📝 **Free meeting transcription** — a timestamped transcript of the whole call, written to a local database on your PC.
+- 🗣️ **Speaker labels + auto-detected names** — tells your voice from the guests (mic = *You*; call voices split into Speaker 1/2/3), and fills in **real names** once the conversation makes them clear, but only when it's confident.
+- ⚡ **Optional word-by-word live transcript** — watch the text form in real time (an optional on-demand model).
+- 🧾 **Free meeting summary** — condenses the transcript into key points and topics on-device. It's **extractive** (built only from sentences that were actually said), so it's instant and can't hallucinate. No extra model, no cloud.
+- ↩️ **Resume a meeting** and an editable transcript + notes, in a floating, theme-matched panel.
+
+| | **AuraScribe Notetaker** | Otter.ai | Fireflies | Fathom |
+|---|:---:|:---:|:---:|:---:|
+| Price | **Free forever** | Freemium / paid | Freemium / paid | Freemium / paid |
+| Open source | **✅** | ❌ | ❌ | ❌ |
+| Runs on-device (no cloud) | **✅** | ❌ | ❌ | ❌ |
+| No bot joins the call | **✅** | ❌ | ❌ | ❌ |
+| No account required | **✅** | ❌ | ❌ | ❌ |
+
+**One honest limit:** the Notetaker is **Windows-only** for now (it captures system audio via WASAPI),
+and the built-in summary is extractive key points rather than a fluent written narrative. Everything
+stays local, with no cloud and no account.
+
+<sub>*Also searched as: free meeting recording, free meeting transcription, free meeting transcript, free meeting summariser / summarizer, free open source meeting recording, open source meeting notetaker, offline meeting transcription, transcribe meetings locally, Otter.ai alternative, Fireflies alternative.*</sub>
 
 ## 🔒 Privacy
 
